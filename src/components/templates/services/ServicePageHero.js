@@ -7,8 +7,8 @@ const ServicePageHero = ({ serviceSlug, breadcrums }) => {
 	const service = services[serviceIndex];
 	if (!service) return null;
 	const heroStyles = ["service-editorial-clean", "service-editorial", "service-split"];
-	const isDedicatedEngineeringPods = serviceSlug === "dedicated-engineering-pods";
-	const heroStyle = service.heroStyle || (serviceSlug === "us-it-staffing"
+	const isDedicatedEngineeringPods = serviceSlug === "dedicated-engineering-pods" || serviceSlug === "engineering-pods";
+	const heroStyle = service.heroStyle || (serviceSlug === "technology-staffing"
 		? heroStyles[2]
 		: serviceSlug === "industrial-skilled-workforce"
 			? heroStyles[0]
@@ -27,7 +27,7 @@ const ServicePageHero = ({ serviceSlug, breadcrums }) => {
 				{ name: "Services", path: "/services" },
 				{ name: service.category, path: `/services/${service.categoryId}` },
 			]}
-			image={serviceSlug === "us-it-staffing"
+			image={serviceSlug === "technology-staffing"
 				? "/images/service/technology-talent-hero.webp"
 				: service.img4 || service.img}
 			imageAlt={service.imageAlt || `${service.title} service`}

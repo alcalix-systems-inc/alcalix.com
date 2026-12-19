@@ -599,7 +599,7 @@ START: Theme Slider CSS
 
 	.hero-title {
 		font-family: var(--tj-ff-heading);
-		font-size: clamp(36px, 5vw, 68px);
+		font-size: clamp(32px, calc(2.5vw + 21px), 50px);
 		font-weight: var(--tj-fw-bold);
 		line-height: 1.07;
 		letter-spacing: -0.028em;
@@ -614,7 +614,7 @@ START: Theme Slider CSS
 		}
 
 		@media #{$sm, $xs} {
-			font-size: clamp(34px, 9.2vw, 44px);
+			font-size: clamp(32px, calc(2.5vw + 21px), 50px);
 			line-height: 1.1;
 			margin-bottom: 18px;
 		}
@@ -681,6 +681,18 @@ START: Theme Slider CSS
 			transform: none;
 			flex-direction: row;
 		}
+	}
+
+	.hero-playback {
+		position: absolute;
+		z-index: 10;
+		bottom: 28px;
+		right: 5%;
+		color: white;
+		width: 44px;
+		height: 44px;
+		background: transparent;
+		border: 0;
 	}
 
 	.hero-stepper-node {
@@ -759,7 +771,7 @@ START: Theme Slider CSS
 		.hero-bg-layer.is-active,
 		.hero-eyebrow,
 		.hero-title,
-		.hero-title-line,
+		.hero-title .hero-title-line,
 		.hero-desc,
 		.hero-cta-row {
 			animation: none !important;

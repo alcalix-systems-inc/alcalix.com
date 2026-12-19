@@ -4,32 +4,32 @@ import ButtonPrimary from "@/components/shared/buttons/ButtonPrimary";
 
 const services = [
 	{
-		id: "it-professional-staffing",
-		title: "U.S. IT Staffing",
-		icon: "fa-light fa-users",
-		link: "/services/us-it-staffing",
-		desc: "Recruit software, cloud, data, cybersecurity, infrastructure, and IT support professionals for teams across the United States.",
+		id: "technology-staffing",
+		title: "Technology Staffing",
+		icon: "fa-light fa-code",
+		link: "/services/technology-staffing",
+		desc: "Engineer-vetted AI/ML, Cloud, DevOps/SRE, Data Engineering, and Software specialists across contract, contract-to-hire, and permanent roles.",
 	},
 	{
-		id: "us-non-it-staffing",
-		title: "U.S. Non-IT Staffing",
-		icon: "fa-light fa-briefcase",
-		link: "/services/us-non-it-staffing",
-		desc: "Find administrative, HR, accounting, finance, customer support, operations, and skilled workforce talent.",
+		id: "packaged-services",
+		title: "Packaged Services & Pods",
+		icon: "fa-light fa-diagram-project",
+		link: "/services/packaged-services",
+		desc: "2–4 week fixed-scope AI Readiness Assessments, Cloud Cost & Reliability Reviews, and dedicated 2–5 person engineering pods.",
 	},
 	{
 		id: "contract-temporary-staffing",
-		title: "Contract & Temporary Staffing",
+		title: "Contract & Direct Hire",
 		icon: "fa-light fa-calendar",
 		link: "/services/contract-temporary-staffing",
-		desc: "Add short-term, project-based, seasonal, or contract-to-hire talent as your workload and staffing needs change.",
+		desc: "Flexible short-term, project-based, contract-to-hire, or direct permanent placement tailored to your roadmap.",
 	},
 	{
-		id: "direct-hire-permanent-placement",
-		title: "Direct Hire & Permanent Placement",
-		icon: "fa-light fa-user-check",
-		link: "/services/direct-hire-permanent-placement",
-		desc: "Recruit full-time professionals for leadership, specialized, and hard-to-fill roles across technology and business teams.",
+		id: "non-it-staffing",
+		title: "Non-IT Staffing",
+		icon: "fa-light fa-briefcase",
+		link: "/services/non-it-staffing",
+		desc: "Selective recruiting support across administrative, HR, accounting, finance, customer service, and operations teams.",
 	},
 ];
 
@@ -37,17 +37,13 @@ const AboutServicesProvide = () => {
 	return (
 		<section className="tj-service-section service-4 section-gap bg-white">
 			<div className="container">
-				<div className="row justify-content-center">
-					<div className="col-lg-8 text-center">
-						<div className="sec-heading style-4">
-							<span className="sub-title wow fadeInUp" data-wow-delay=".2s">
-								<i className="tji-box"></i>Staffing Services
-							</span>
-							<h2 className="sec-title title-anim">
-								Our U.S. staffing services
-							</h2>
-						</div>
-					</div>
+				<div className="sec-heading style-4">
+					<span className="sub-title wow fadeInUp" data-wow-delay=".2s">
+						<i className="tji-box"></i>Capabilities &amp; Services
+					</span>
+					<h2 className="sec-title title-anim">
+						Specialist staffing &amp; packaged services
+					</h2>
 				</div>
 
 				<div className="row row-gap-4">

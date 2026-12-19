@@ -1,74 +1,42 @@
 import Footer2 from "@/components/layout/footer/Footer2";
 import Header from "@/components/layout/header/Header";
-import AboutWhoWeAre from "@/components/sections/about/AboutWhoWeAre";
 import Hero2 from "@/components/sections/hero/Hero2";
-import OurLegacy from "@/components/sections/about/OurLegacy";
 import WhatWeExcelAt from "@/components/sections/services/WhatWeExcelAt";
-import WhyUsSection from "@/components/sections/services/WhyUsSection";
-import USStaffingProcess from "@/components/sections/process/USStaffingProcess";
-import dynamic from "next/dynamic";
-import Cta2 from "@/components/sections/cta/Cta2";
+import AlcalixDifference from "@/components/sections/process/AlcalixDifference";
 
-const Faq2 = dynamic(() => import("@/components/sections/faq/Faq2"));
 import BackToTop from "@/components/shared/others/BackToTop";
 import ClientWrapper from "@/components/shared/wrappers/ClientWrapper";
 
+import siteConfig from "@/config/siteConfig";
 import { constructMetadata } from "@/libs/seo";
 
-const staffingFaqs = [
-	{
-		title: "What types of roles does Alcalix help employers fill?",
-		desc: "We support U.S. hiring across IT, business, operations, and skilled workforce roles. The search is shaped around the responsibilities and experience your team needs.",
-		initActive: true,
-	},
-	{
-		title: "Which hiring models can we discuss?",
-		desc: "We can discuss contract, temporary, contract-to-hire, and direct-hire recruiting based on the role and your hiring plan.",
-	},
-	{
-		title: "Can you help with both IT and non-IT staffing?",
-		desc: "Yes. We work on technology roles as well as administrative, HR, finance, customer service, operations, and skilled labor needs.",
-	},
-	{
-		title: "How does the staffing process begin?",
-		desc: "We start by learning about the role, required skills, location, schedule, and timing. That helps us align sourcing and screening with your requirements.",
-	},
-	{
-		title: "Where do you recruit candidates?",
-		desc: "Alcalix supports employers hiring across the United States. Share the work location and any schedule or work arrangement details when you contact us.",
-	},
-	{
-		title: "What information should we share about an open role?",
-		desc: "A job description, must-have skills, team context, location, schedule, hiring model, and target start date are useful details for an initial conversation.",
-	},
-];
+import BootstrapWrapper from "@/components/shared/wrappers/BootstrapWrapper";
+import FaqItem from "@/components/shared/faq/FaqItem";
+import ButtonPrimary from "@/components/shared/buttons/ButtonPrimary";
 
-const staffingStrengths = [
+const positioningFaqs = [
 	{
-		title: "One partner for varied hiring needs",
-		desc: "Bring IT, non-IT, and skilled labor searches together with one partner who can support different teams and role types.",
-		icon: "fa-regular fa-people-group",
+		initActive: true,
+		title: "How quickly can we meet candidates?",
+		desc: "We aim to send up to three screened profiles per role within 72 hours of agreeing on the role. Each profile includes a technical scorecard.",
 	},
 	{
-		title: "Role-first candidate matching",
-		desc: "We focus each search on the experience, responsibilities, location, and schedule you identify for the role.",
-		icon: "fa-regular fa-user-check",
+		title: "Can we hire on contract or permanently?",
+		desc: "Yes. Choose a contract for a defined period, contract-to-hire if you want to work together first, or direct hire for a permanent role.",
 	},
 	{
-		title: "Flexible ways to hire",
-		desc: "Choose contract, temporary, contract-to-hire, or direct-hire support to fit the position and your workforce plan.",
-		icon: "fa-regular fa-shuffle",
+		title: "What does a fixed-scope project include?",
+		desc: "We agree on deliverables and timing before work begins. An AI readiness assessment identifies feasible use cases, while a cloud review prioritizes cost and reliability improvements. Data & BI Quick-Start builds your first dashboard. AI Governance Starter maps your models, risks and policy gaps.",
 	},
 	{
-		title: "Responsive communication",
-		desc: "Keep hiring priorities, candidate feedback, and next steps clear as the search moves forward.",
-		icon: "fa-regular fa-comments",
+		title: "Can you support us after launch?",
+		desc: "Our managed teams run cloud platforms and monitor reliability. You can also work with a part-time AI or data lead for ongoing technical guidance.",
 	},
 ];
 
 export const metadata = constructMetadata({
-	title: "Alcalix Systems Inc. | U.S. IT & Non-IT Staffing Solutions",
-	description: "Alcalix Systems Inc. provides U.S. IT and Non-IT staffing solutions across contract, temporary, contract-to-hire, and permanent hiring.",
+	title: `${siteConfig.company.name} | Your Niche Hiring Partner`,
+	description: `Your niche hiring partner for modern engineering teams. Hire specialist engineers vetted by practitioners, build a dedicated team, or deliver fixed-scope projects.`,
 	canonicalUrl: "/",
 });
 
@@ -79,28 +47,26 @@ export default function Home() {
 			<Header />
 			<div id="smooth-wrapper">
 				<div id="smooth-content">
-					<main>
+					<main className="alcalix-home">
 						<Hero2 />
-						<OurLegacy />
 						<WhatWeExcelAt />
-						<AboutWhoWeAre homepage />
-						<WhyUsSection
-							title="Why choose Alcalix"
-							description="A practical, people-focused staffing approach helps you find the right talent and keep work moving. We build each search around your roles, team, and hiring plan."
-							items={staffingStrengths}
-							className="home-staffing-why"
-						/>
-						<USStaffingProcess id="home-us-staffing-process" compact />
-						<Cta2 title="Tell us who you need to hire." buttonText="Talk to a staffing specialist" />
-						<Faq2
-							type={2}
-							data={staffingFaqs}
-							title="Frequently asked questions"
-							rightTitle="Common questions about staffing"
-							showCallBox={false}
-							imageSrc="/images/faq/faq.jpg"
-							imageAlt="Professionals discussing a hiring plan"
-						/>
+						<AlcalixDifference />
+						<section className="home-band container home-faq">
+							<div><span className="home-label">FAQ</span><h2>Common questions</h2></div>
+							<BootstrapWrapper>
+								<div id="faqOne" className="accordion tj-faq">
+									{positioningFaqs.map((item, idx) => (
+										<FaqItem key={item.title} item={item} idx={idx} />
+									))}
+								</div>
+							</BootstrapWrapper>
+						</section>
+						<section className="home-band home-dark home-contact">
+							<div className="container">
+								<h2>What are you building?</h2>
+								<ButtonPrimary text="Talk to a specialist" url="/contact-us" />
+							</div>
+						</section>
 					</main>
 					<Footer2 />
 				</div>

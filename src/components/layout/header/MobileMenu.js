@@ -58,23 +58,13 @@ const MobileMenu = ({ isMobileMenuOpen, setIsMobileMenuOpen }) => {
 						<div className="social-links style-3">
 							<ul>
 								<li>
-									<Link href={siteConfig.socialLinks.facebook} target="_blank">
-										<i className="fa-brands fa-facebook-f"></i>
-									</Link>
-								</li>
-								<li>
-									<Link href={siteConfig.socialLinks.instagram} target="_blank">
-										<i className="fa-brands fa-instagram"></i>
-									</Link>
-								</li>
-								<li>
-									<Link href={siteConfig.socialLinks.twitter} target="_blank">
-										<i className="fa-brands fa-x-twitter"></i>
-									</Link>
-								</li>
-								<li>
-									<Link href={siteConfig.socialLinks.linkedin} target="_blank">
+									<Link href={siteConfig.socialLinks.linkedin} target="_blank" rel="noreferrer" aria-label="LinkedIn">
 										<i className="fa-brands fa-linkedin-in"></i>
+									</Link>
+								</li>
+								<li>
+									<Link href={siteConfig.socialLinks.twitter} target="_blank" rel="noreferrer" aria-label="X">
+										<i className="fa-brands fa-x-twitter"></i>
 									</Link>
 								</li>
 							</ul>

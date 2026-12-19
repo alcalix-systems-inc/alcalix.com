@@ -8,8 +8,8 @@ import ClientWrapper from "@/components/shared/wrappers/ClientWrapper";
 import { constructMetadata } from "@/libs/seo";
 
 export const metadata = constructMetadata({
-	title: "U.S. IT & Non-IT Staffing Services | Alcalix Systems Inc.",
-	description: "Explore U.S. IT and non-IT staffing, contract and temporary staffing, and direct hire recruiting services from Alcalix Systems Inc.",
+	title: "Technology Staffing, Packaged Services & Pods | Alcalix Systems Inc.",
+	description: "Explore engineer-vetted technology staffing, 2–4 week AI Readiness and Cloud Cost & Reliability reviews, engineering pods, and Non-IT staffing from Alcalix.",
 	image: "/images/bg/service-banner.jpg",
 	canonicalUrl: "/services",
 });

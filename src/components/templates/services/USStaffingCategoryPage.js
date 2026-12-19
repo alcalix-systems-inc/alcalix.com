@@ -19,7 +19,7 @@ const USStaffingCategoryPage = ({ category }) => (
       <div className="container">
         <div className="row align-items-center gy-4">
           <div className="col-lg-6">
-            <span className="us-staffing-eyebrow">Staffing across the United States</span>
+            <span className="us-staffing-eyebrow">{category.id === "packaged-services" ? "Fixed-Scope Delivery & Pods" : "Specialist Talent & Delivery"}</span>
             <h2 id="category-overview-title">{category.overviewTitle}</h2>
             {category.overview.split("\n\n").map((paragraph) => <p className="us-staffing-detail__intro" key={paragraph}>{paragraph}</p>)}
           </div>

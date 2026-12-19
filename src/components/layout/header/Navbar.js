@@ -15,6 +15,7 @@ const Navbar = ({ headerType, isStickyHeader }) => {
 	const aboutNav = makeActiveLink(navItems.find((item) => item.id === 2));
 	const serviceNav = makeActiveLink(navItems.find((item) => item.id === 3));
 	const industriesNav = makeActiveLink(navItems.find((item) => item.id === 4));
+	const vettingNav = makeActiveLink(navItems.find((item) => item.id === 5));
 	const contactNav = makeActiveLink(navItems.find((item) => item.id === 7));
 	const handleScroll = (e, href) => {
 		e.preventDefault();
@@ -138,6 +139,13 @@ const Navbar = ({ headerType, isStickyHeader }) => {
 								</div>
 							</li>
 						</ul>
+					</li>
+
+					{/* How We Vet */}
+					<li className={vettingNav?.isActive ? "active current-menu-ancestor" : ""}>
+						<Link href={vettingNav?.path ? vettingNav?.path : "/how-we-vet"}>
+							{vettingNav?.name ? vettingNav?.name : "How We Vet"}
+						</Link>
 					</li>
 
 				</ul>

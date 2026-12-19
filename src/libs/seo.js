@@ -1,7 +1,7 @@
 const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "https://www.alcalix.com").replace(/\/$/, "");
 const SITE_NAME = "Alcalix Systems Inc.";
-const DEFAULT_TITLE = "Alcalix Systems Inc. | U.S. IT & Non-IT Staffing Solutions";
-const DEFAULT_DESCRIPTION = "Alcalix Systems Inc. provides U.S. IT and Non-IT staffing solutions.";
+const DEFAULT_TITLE = "Alcalix Systems Inc. | Your Niche Hiring Partner";
+const DEFAULT_DESCRIPTION = "Your niche hiring partner for modern technology teams — engineer-vetted talent, engineering pods, and fixed-scope delivery.";
 const DEFAULT_OG_IMAGE = "/images/alcalix-og.jpg";
 
 const DEFAULT_ICONS = {
@@ -85,11 +85,15 @@ export function constructMetadata({
 const BASE_KEYWORDS = [
     "Alcalix",
     "Alcalix Systems Inc",
-    "U.S. IT Staffing",
+    "Your niche hiring partner",
+    "Technology Staffing",
+    "AI and ML Engineering Talent",
+    "Cloud and DevOps Staffing",
+    "Data Engineering Talent",
+    "Engineering Pods",
+    "AI Readiness Assessment",
+    "Cloud Cost and Reliability Review",
     "Non-IT Staffing",
-    "Workforce Solutions",
-    "Contract Staffing",
-    "Direct Hire",
 ];
 
 function extractKeywords(text) {

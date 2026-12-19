@@ -35,9 +35,7 @@ const ContactMenu = ({ isContactOpen, setIsContactOpen }) => {
 						</div>
 						<div className="offcanvas-text">
 							<p>
-								Developing personalize our customer journeys to increase
-								satisfaction & loyalty of our expansion recognized by industry
-								leaders.
+								{siteConfig.company.tagline} for modern engineering teams—delivering vetted specialists in days, engineering pods, and fixed-scope outcomes.
 							</p>
 						</div>
 						<div className="hamburger-infos">
@@ -63,23 +61,13 @@ const ContactMenu = ({ isContactOpen, setIsContactOpen }) => {
 						<div className="social-links style-3">
 							<ul>
 								<li>
-									<a href={siteConfig.socialLinks.facebook} target="_blank">
-										<i className="fa-brands fa-facebook-f"></i>
-									</a>
-								</li>
-								<li>
-									<a href={siteConfig.socialLinks.instagram} target="_blank">
-										<i className="fa-brands fa-instagram"></i>
-									</a>
-								</li>
-								<li>
-									<a href={siteConfig.socialLinks.twitter} target="_blank">
-										<i className="fa-brands fa-x-twitter"></i>
-									</a>
-								</li>
-								<li>
-									<a href={siteConfig.socialLinks.linkedin} target="_blank">
+									<a href={siteConfig.socialLinks.linkedin} target="_blank" rel="noreferrer" aria-label="LinkedIn">
 										<i className="fa-brands fa-linkedin-in"></i>
+									</a>
+								</li>
+								<li>
+									<a href={siteConfig.socialLinks.twitter} target="_blank" rel="noreferrer" aria-label="X">
+										<i className="fa-brands fa-x-twitter"></i>
 									</a>
 								</li>
 							</ul>

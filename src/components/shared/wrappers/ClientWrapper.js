@@ -29,9 +29,28 @@ const ClientWrapper = () => {
 		import("wow.js").then(({ default: WOW }) => {
 			new WOW().init();
 		});
+		const page = document.querySelector(".how-we-vet-page");
+		const revealItems = page?.querySelectorAll(".vet-reveal") ?? [];
+		const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+		let revealObserver;
+		if (reduceMotion || !("IntersectionObserver" in window)) {
+			revealItems.forEach(item => item.classList.add("is-visible"));
+		} else {
+			revealObserver = new IntersectionObserver(entries => {
+				entries.forEach(entry => {
+					if (!entry.isIntersecting) return;
+					const delay = entry.target.dataset.vetDelay;
+					if (delay) entry.target.style.setProperty("--vet-reveal-delay", delay);
+					entry.target.classList.add("is-visible");
+					revealObserver.unobserve(entry.target);
+				});
+			}, { threshold: 0.12 });
+			revealItems.forEach(item => revealObserver.observe(item));
+		}
 		smoothScrollToTop();
 		const cleanup = tjMagicCursorAnimation();
 		return () => {
+			if (revealObserver) revealObserver.disconnect();
 			if (cleanup) cleanup();
 		};
 	}, []);

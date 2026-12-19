@@ -2,20 +2,19 @@ import siteConfig from "@/config/siteConfig";
 
 export const footerData = {
     socialLinks: [
-        { icon: "fa-brands fa-linkedin-in", link: siteConfig.socialLinks.linkedin },
-        { icon: "fa-brands fa-facebook-f", link: siteConfig.socialLinks.facebook },
-        { icon: "fa-brands fa-x-twitter", link: siteConfig.socialLinks.twitter },
-        { icon: "fa-brands fa-youtube", link: siteConfig.socialLinks.youtube },
-        { icon: "fa-brands fa-instagram", link: siteConfig.socialLinks.instagram },
+        { icon: "fa-brands fa-linkedin-in", link: siteConfig.socialLinks.linkedin, label: "LinkedIn" },
+        { icon: "fa-brands fa-x-twitter", link: siteConfig.socialLinks.twitter, label: "X (Twitter)" },
     ],
     services: [
-        { label: "U.S. IT Staffing", link: "/services/us-it-staffing" },
-        { label: "U.S. Non-IT Staffing", link: "/services/us-non-it-staffing" },
+        { label: "Technology Staffing", link: "/services/technology-staffing" },
+        { label: "Packaged Services & Pods", link: "/services/packaged-services" },
         { label: "Contract & Temporary Staffing", link: "/services/contract-temporary-staffing" },
         { label: "Direct Hire & Permanent Placement", link: "/services/direct-hire-permanent-placement" },
+        { label: "Non-IT Staffing", link: "/services/non-it-staffing" },
     ],
     company: [
         { label: "About Us", link: "/about" },
+        { label: "How We Vet", link: "/how-we-vet" },
         { label: "Contact Us", link: "/contact-us" },
     ],
   
@@ -32,7 +31,7 @@ export const footerData = {
         // { label: "Media Kit", link: "#" },
     ],
     contactInfo: {
-        description: "U.S. staffing for technology, business, and operations teams.",
+        description: "Your niche hiring partner for modern engineering teams — vetted specialists, delivery pods, and fixed-scope outcomes.",
         address: siteConfig.address.full,
         phone: siteConfig.phone.display,
         email: siteConfig.email,

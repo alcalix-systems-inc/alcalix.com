@@ -24,14 +24,14 @@ export async function generateMetadata({ params }) {
     if (!category) {
         return constructMetadata({
             title: "Service Category | Alcalix Systems Inc.",
-            description: "Discover our specialized U.S. IT and non-IT staffing services.",
+            description: "Discover our specialist technology staffing, engineering pods, and fixed-scope assessments.",
             noIndex: true,
         });
     }
 
     return constructMetadata({
         title: category.metaTitle || `${category.name} | Services | Alcalix Systems Inc.`,
-        description: category.metaDescription || category.desc || "Discover our specialized U.S. IT and non-IT staffing services.",
+        description: category.metaDescription || category.desc || "Discover our specialist technology staffing, engineering pods, and fixed-scope assessments.",
         canonicalUrl: `/services/${id}`,
     });
 }

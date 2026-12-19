@@ -3,21 +3,21 @@ import React from "react";
 const pillars = [
 	{
 		id: 1,
-		title: "Understand the role",
-		icon: "fa-light fa-clipboard-list-check",
-		desc: "We align on responsibilities, required experience, location, schedule, and the hiring timeline before a search begins.",
+		title: "3 vetted engineers, not 10 resumes",
+		icon: "fa-light fa-file-check",
+		desc: "Every shortlisted specialist is technically assessed by a practising engineer and presented with a structured capability scorecard.",
 	},
 	{
 		id: 2,
-		title: "Find relevant candidates",
-		icon: "fa-light fa-users",
-		desc: "We source and screen people against the role criteria, so your team can review candidates with relevant skills and experience.",
+		title: "Targeted 72-hour shortlist cadence",
+		icon: "fa-light fa-stopwatch",
+		desc: "Focused sourcing across specialized engineering stacks lets us move from role alignment to calibrated finalists in days.",
 	},
 	{
 		id: 3,
-		title: "Support your hiring process",
+		title: "30/60/90-day check-ins & pods",
 		icon: "fa-light fa-handshake",
-		desc: "We coordinate candidate communication and interview steps for contract, temporary, contract-to-hire, and permanent searches.",
+		desc: "Ongoing retention check-ins, quarterly reviews, replacement guarantees, and optional fixed-scope reviews keep delivery on track.",
 	},
 ];
 
@@ -25,17 +25,13 @@ const AboutWhatWeDo = () => {
 	return (
 		<section className="tj-choose-section section-gap bg-light">
 			<div className="container">
-				<div className="row justify-content-center">
-					<div className="col-lg-8 text-center">
-						<div className="sec-heading style-4">
-							<span className="sub-title wow fadeInUp" data-wow-delay=".2s">
-								<i className="tji-box"></i>What We Do
-							</span>
-							<h2 className="sec-title title-anim">
-								People-first recruiting for U.S. teams
-							</h2>
-						</div>
-					</div>
+				<div className="sec-heading style-4">
+					<span className="sub-title wow fadeInUp" data-wow-delay=".2s">
+						<i className="tji-box"></i>What We Do
+					</span>
+					<h2 className="sec-title title-anim">
+						Specialist recruiting &amp; delivery built around outcomes
+					</h2>
 				</div>
 
 				<div className="row row-gap-4">

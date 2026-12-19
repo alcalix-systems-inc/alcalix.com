@@ -138,23 +138,13 @@ const Footer = () => {
 								<div className="social-links">
 									<ul>
 										<li>
-											<Link href="https://www.facebook.com/" target="_blank">
-												<i className="fa-brands fa-facebook-f"></i>
-											</Link>
-										</li>
-										<li>
-											<Link href="https://www.instagram.com/" target="_blank">
-												<i className="fa-brands fa-instagram"></i>
-											</Link>
-										</li>
-										<li>
-											<Link href="https://x.com/" target="_blank">
-												<i className="fa-brands fa-x-twitter"></i>
-											</Link>
-										</li>
-										<li>
-											<Link href="https://www.linkedin.com/" target="_blank">
+											<Link href={siteConfig.socialLinks.linkedin} target="_blank" rel="noreferrer" aria-label="LinkedIn">
 												<i className="fa-brands fa-linkedin-in"></i>
+											</Link>
+										</li>
+										<li>
+											<Link href={siteConfig.socialLinks.twitter} target="_blank" rel="noreferrer" aria-label="X">
+												<i className="fa-brands fa-x-twitter"></i>
 											</Link>
 										</li>
 									</ul>

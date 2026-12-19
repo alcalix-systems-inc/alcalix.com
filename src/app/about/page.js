@@ -12,8 +12,8 @@ import { constructMetadata } from "@/libs/seo";
 import siteConfig from "@/config/siteConfig";
 
 export const metadata = constructMetadata({
-	title: `About Us | ${siteConfig.company.name} U.S. Staffing`,
-	description: `Learn about ${siteConfig.company.name}, a U.S. staffing partner for IT, non-IT, contract, temporary, and permanent hiring in ${siteConfig.address.city}, ${siteConfig.address.stateFull}.`,
+	title: `About Us | ${siteConfig.company.name} — Your Niche Hiring Partner`,
+	description: `Learn about ${siteConfig.company.name}, a specialist talent-and-delivery partner for modern technology teams based in ${siteConfig.address.city}, ${siteConfig.address.stateFull}.`,
 	image: "/images/us-staffing/it-staffing.jpg",
 	canonicalUrl: "/about",
 });
@@ -29,8 +29,8 @@ export default function About() {
 						<FullScreenHero
 							title={`About ${siteConfig.company.name}`}
 							text={[
-								"We help U.S. employers find the people they need across technology, business, and operations roles.",
-								`Based in ${siteConfig.address.city}, ${siteConfig.address.stateFull}, we support contract, temporary, contract-to-hire, and permanent hiring across the United States.`,
+								"Your niche hiring partner for modern engineering teams—delivering vetted specialists, engineering pods, and fixed-scope assessments.",
+								`Based in ${siteConfig.address.city}, ${siteConfig.address.stateFull}, we partner with engineering leaders who need practitioners who ship.`,
 							]}
 							breadcrums={[{ name: "About Us", path: "/about" }]}
 							image={"/images/us-staffing/it-staffing.jpg"}
@@ -39,7 +39,11 @@ export default function About() {
 						<AboutWhoWeAre />
 						<AboutWhatWeDo />
 						<AboutServicesProvide />
-						<USStaffingProcess id="about-us-staffing-process" />
+						<USStaffingProcess
+							id="about-us-staffing-process"
+							compact
+							className="us-staffing-process--about-editorial"
+						/>
 						<AboutCompanyLocation />
 					</main>
 					<Footer2 />

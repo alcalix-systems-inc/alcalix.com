@@ -6,51 +6,51 @@ import { useRef } from "react";
 import { Navigation, Pagination } from "swiper/modules";
 import { Swiper, SwiperSlide } from "swiper/react";
 
-const staffingSpecialties = [
+const technicalSpecialties = [
 	{
-		id: "it-professionals",
-		label: "IT talent",
-		title: "IT professionals",
-		image: "/images/us-staffing/it-proffessional.jpg",
-		imageAlt: "Technology professional working in a modern office",
-		roles: "Software, cloud, infrastructure, and IT support roles.",
-		link: "/services/us-it-staffing",
+		id: "ai-machine-learning",
+		label: "AI & ML",
+		title: "AI & Machine Learning",
+		image: "/images/service/advanced-analytics.jpg",
+		imageAlt: "AI and machine learning engineering workspace",
+		roles: "LLM engineers, agents, RAG pipelines, MLOps & applied AI specialists.",
+		link: "/services/technology-staffing/data-ai-talent",
 	},
 	{
-		id: "business-operations",
-		label: "Non-IT talent",
-		title: "Business & operations",
-		image: "/images/us-staffing/non-it.jpg",
-		imageAlt: "Operations professionals working at an industrial site",
-		roles: "Administrative, HR, finance, customer service, and operations.",
-		link: "/services/us-non-it-staffing",
+		id: "cloud-devops-sre",
+		label: "Infrastructure",
+		title: "Cloud, DevOps & SRE",
+		image: "/images/us-staffing/it-staffing.jpg",
+		imageAlt: "Cloud and DevOps engineering team collaborating",
+		roles: "Cloud architects, Kubernetes, platform reliability, CI/CD & DevSecOps.",
+		link: "/services/technology-staffing/cloud-devops-infrastructure",
 	},
 	{
-		id: "skilled-workforce",
-		label: "Non-IT talent",
-		title: "Skilled labor & trades",
-		image: "/images/us-staffing/blue-coller-2.jpg",
-		imageAlt: "Skilled workers prepared for hands-on industrial work",
-		roles: "Warehouse, manufacturing, trades, and other hands-on roles.",
-		link: "/services/us-non-it-staffing",
-	},
-	{
-		id: "data-analytics",
-		label: "IT talent",
-		title: "Data & analytics",
+		id: "data-ai-governance",
+		label: "Data & Security",
+		title: "Data & AI Governance",
 		image: "/images/service/data-engineering.jpg",
-		imageAlt: "Data professional reviewing analytics on a screen",
-		roles: "Data analysts, engineers, BI developers, and AI specialists.",
-		link: "/services/us-it-staffing/data-ai-talent",
+		imageAlt: "Data engineering and analytics dashboards",
+		roles: "Data engineers, BI platforms, cloud security & AI governance readiness.",
+		link: "/services/technology-staffing/cybersecurity-it-support",
 	},
 	{
-		id: "security-support",
-		label: "IT talent",
-		title: "Cybersecurity & support",
+		id: "software-engineering",
+		label: "Engineering",
+		title: "Software & App Engineering",
+		image: "/images/us-staffing/it-proffessional.jpg",
+		imageAlt: "Software engineers reviewing application architecture",
+		roles: "Full-stack, backend, API, and quality engineers built for cloud stacks.",
+		link: "/services/technology-staffing/software-application-development",
+	},
+	{
+		id: "packaged-delivery-pods",
+		label: "Packaged Delivery",
+		title: "Pods & Fixed-Scope Reviews",
 		image: "/images/service/security-assessment.jpg",
-		imageAlt: "Cybersecurity professional monitoring systems",
-		roles: "Security analysts, service desk, and technical support roles.",
-		link: "/services/us-it-staffing/cybersecurity-it-support",
+		imageAlt: "Technical review and packaged delivery team",
+		roles: "2–5 engineer pods plus AI Readiness and Cloud Cost & Reliability reviews.",
+		link: "/services/packaged-services",
 	},
 ];
 
@@ -62,11 +62,11 @@ const OurLegacy = () => {
 			<div className="container">
 				<div className="staffing-specialties-heading">
 					<div>
-						<span className="legacy-eyebrow">U.S. staffing specialties</span>
-						<h2 id="staffing-specialties-title" className="legacy-title">Talent for every team.</h2>
-						<p>Explore the IT, business, operations, and skilled workforce roles we help employers fill.</p>
+						<span className="legacy-eyebrow">Core technical specialties</span>
+						<h2 id="staffing-specialties-title" className="legacy-title">Specialist Talent Across Modern Engineering.</h2>
+						<p>From AI, cloud, and data platforms to full-stack software, security, and delivery pods—explore the capabilities your teams rely on.</p>
 					</div>
-					<div className="staffing-specialties-controls" aria-label="Staffing specialties carousel controls">
+					<div className="staffing-specialties-controls" aria-label="Technical specialties carousel controls">
 						<button type="button" className="staffing-specialties-prev" onClick={() => swiperRef.current?.slidePrev()} aria-label="Previous specialties">
 							<i className="tji-arrow-left" aria-hidden="true" />
 						</button>
@@ -91,7 +91,7 @@ const OurLegacy = () => {
 					}}
 					className="staffing-specialties-swiper"
 				>
-					{staffingSpecialties.map((specialty) => (
+					{technicalSpecialties.map((specialty) => (
 						<SwiperSlide key={specialty.id}>
 							<article className="staffing-specialty-card">
 								<Link href={specialty.link} className="staffing-specialty-card__media">
@@ -102,7 +102,7 @@ const OurLegacy = () => {
 									<h3><Link href={specialty.link}>{specialty.title}</Link></h3>
 									<p>{specialty.roles}</p>
 									<Link href={specialty.link} className="staffing-specialty-card__link">
-										Explore roles <i className="tji-arrow-right-long" aria-hidden="true" />
+										Explore capability <i className="tji-arrow-right-long" aria-hidden="true" />
 									</Link>
 								</div>
 							</article>
@@ -110,6 +110,11 @@ const OurLegacy = () => {
 					))}
 				</Swiper>
 				<div className="staffing-specialties-pagination" aria-label="Choose a specialties slide" />
+				<div className="staffing-specialties-secondary-link">
+					<Link href="/services/non-it-staffing">
+						Also supporting Non-IT &amp; Operations Staffing <i className="tji-arrow-right-long" aria-hidden="true" />
+					</Link>
+				</div>
 			</div>
 		</section>
 	);

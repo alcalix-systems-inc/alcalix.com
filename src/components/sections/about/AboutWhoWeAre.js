@@ -15,7 +15,7 @@ const AboutWhoWeAre = ({ homepage = false }) => {
 							<div className={`about-img overflow-hidden${homepage ? " homepage-who-we-are__image-frame" : ""}`}>
 								<Image
 									src={homepage ? "/images/us-staffing/it-proffessional.jpg" : "/images/us-staffing/non-it.jpg"}
-									alt={homepage ? "Technology professionals working together at a computer" : "Skilled workers coordinating at an industrial worksite"}
+									alt={homepage ? "Engineering and technical delivery team collaborating" : "Alcalix specialists reviewing delivery plans"}
 									{...(homepage
 										? { fill: true, sizes: "(max-width: 991px) 100vw, 50vw", style: { objectFit: "cover", objectPosition: "center 35%" } }
 										: { width: 591, height: 639, style: { width: "100%", height: "auto", borderRadius: "12px" } })}
@@ -31,28 +31,28 @@ const AboutWhoWeAre = ({ homepage = false }) => {
 									<i className="tji-box"></i>Who We Are
 								</span>
 								<h2 className="sec-title">
-									A staffing partner built around people and the work they do.
+									Your niche hiring partner—built by practitioners, not resume forwarders.
 								</h2>
 							</div>
 							<div className="desc wow fadeInUp" data-wow-delay=".3s">
 								<p>
 									{homepage
-										? `${siteConfig.company.name} is a U.S.-focused staffing partner for employers building dependable teams across technology, business, and operations.`
-										: `${siteConfig.company.name} is a U.S. staffing company based in ${siteConfig.address.city}, ${siteConfig.address.stateFull}. We help employers find IT and non-IT professionals for the work their teams need to get done.`}
+										? `${siteConfig.company.name} helps engineering and data leaders ship AI, cloud, and data projects faster—without wading through stacks of unscreened resumes.`
+										: `${siteConfig.company.name} is a specialist technology talent and delivery partner based in ${siteConfig.address.city}, ${siteConfig.address.stateFull}. We pair focused technical staffing with fixed-scope engineering delivery.`}
 								</p>
 								<p>
 									{homepage
-										? "Our searches span IT and non-IT roles—from software, cloud, and data professionals to administrative, finance, customer support, operations, and skilled labor talent."
-										: "We start by understanding the role, team, location, and timing. Then we source and screen candidates against the experience you need, supporting contract, temporary, contract-to-hire, and direct-hire searches across the United States."}
+										? "Instead of acting as a high-volume generalist agency, we focus on hard-to-fill engineering roles—pairing practising-engineer screening with 2–5 person delivery pods and fixed-scope assessments."
+										: "We align on your architecture, production stack, and milestone goals upfront, then deploy pre-vetted specialists on contract, contract-to-hire, direct hire, or engineering pods—plus Non-IT staffing when your teams need broader operational coverage."}
 								</p>
 								{homepage && (
 									<p>
-										We learn the role requirements, location, schedule, and timing first, then shape sourcing and screening around the people your team needs. Choose contract, temporary, contract-to-hire, or direct-hire support.
+										Every placement is backed by structured technical scorecards, a targeted 72-hour shortlist cadence, and 30/60/90-day check-ins—plus selective Non-IT staffing support for growing teams.
 									</p>
 								)}
 							</div>
 							<div className="about-btn-area wow fadeInUp" data-wow-delay=".4s">
-								<ButtonPrimary text={homepage ? "Meet Alcalix" : "Contact Our Team"} url={homepage ? "/about" : "/contact-us"} />
+								<ButtonPrimary text={homepage ? "See How We Vet" : "Contact Our Team"} url={homepage ? "/how-we-vet" : "/contact-us"} />
 							</div>
 						</div>
 					</div>

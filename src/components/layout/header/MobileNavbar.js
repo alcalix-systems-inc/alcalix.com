@@ -10,8 +10,8 @@ const MobileNavbar = () => {
 	const pagesNav = navItems.find((item) => item.id === 2);
 	const serviceNav = navItems.find((item) => item.id === 3);
 	const industriesNav = navItems.find((item) => item.id === 4);
+	const vettingNav = navItems.find((item) => item.id === 5);
 	const contactNav = navItems.find((item) => item.id === 7);
-	const blogsNav = navItems.find((item) => item.id === 8);
 	return (
 		<div className="hamburger_menu">
 			<div className="mobile_menu mean-container">
@@ -108,8 +108,8 @@ const MobileNavbar = () => {
 									: ""}
 							</MobileMenuItem>
 							<li>
-								<Link href={blogsNav?.path ? blogsNav?.path : "#"}>
-									{blogsNav?.name}
+								<Link href={vettingNav?.path ? vettingNav?.path : "/how-we-vet"}>
+									{vettingNav?.name ? vettingNav?.name : "How We Vet"}
 								</Link>
 							</li>
 							<li className="mean-last">

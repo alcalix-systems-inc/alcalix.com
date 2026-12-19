@@ -607,4 +607,45 @@
 	@media (prefers-reduced-motion: reduce) {
 		.staffing-specialty-card, .staffing-specialty-card__link i, .staffing-specialties-controls button { transition: none; }
 	}
+
+	.staffing-specialties-secondary-link {
+		margin-top: 26px;
+		text-align: center;
+
+		a {
+			display: inline-flex;
+			align-items: center;
+			gap: 8px;
+			font-size: 14px;
+			font-weight: 600;
+			color: #475569;
+			transition: color 0.2s ease;
+
+			i {
+				color: var(--tj-color-theme-primary);
+				transition: transform 0.2s ease;
+			}
+
+			&:hover,
+			&:focus-visible {
+				color: #081022;
+				i {
+					transform: translateX(4px);
+				}
+			}
+
+			&:focus-visible {
+				outline: 2px solid var(--tj-color-theme-primary);
+				outline-offset: 4px;
+				border-radius: 4px;
+			}
+		}
+
+		@media (prefers-reduced-motion: reduce) {
+			a,
+			a i {
+				transition: none;
+			}
+		}
+	}
 }

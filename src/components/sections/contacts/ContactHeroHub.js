@@ -24,13 +24,12 @@ const ContactHeroHub = () => {
 
 			<div className="container contact-hero-content">
 				<div className="hero-left-content">
-					<p className="hero-eyebrow">U.S. Staffing Solutions</p>
+					<p className="hero-eyebrow">{siteConfig.company.tagline}</p>
 					<h1 className="hero-main-title">
-						The people your team needs, <span>within reach.</span>
+						Engineers who ship, <span>within reach.</span>
 					</h1>
 					<p className="hero-main-desc">
-						Tell us about the role you need to fill. We recruit technology, business,
-						operations, and skilled workforce talent across the United States.
+						Tell us about the specialist role, engineering pod, or fixed-scope assessment you need. We focus on modern engineering and technology teams—plus selective Non-IT staffing.
 					</p>
 
 					<div className="hero-actions">

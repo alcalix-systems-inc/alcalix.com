@@ -16,76 +16,70 @@
 		"submenu": [
 			{
 				"id": 1,
-				"name": "U.S. IT Staffing",
-				"path": "/services/us-it-staffing",
+				"name": "Technology Staffing",
+				"path": "/services/technology-staffing",
 				"items": [
 					{
 						"id": 1,
-						"name": "Software & Application Development",
-						"icon": "tji-service-1",
-						"path": "/services/us-it-staffing/software-application-development"
+						"name": "Cloud, DevOps & Infrastructure",
+						"icon": "tji-service-3",
+						"path": "/services/technology-staffing/cloud-devops-infrastructure"
 					},
 					{
 						"id": 2,
-						"name": "Cloud, DevOps & Infrastructure",
-						"icon": "tji-service-3",
-						"path": "/services/us-it-staffing/cloud-devops-infrastructure"
+						"name": "Data & AI Talent",
+						"icon": "tji-service-2",
+						"path": "/services/technology-staffing/data-ai-talent"
 					},
 					{
 						"id": 3,
-						"name": "Data & AI Talent",
-						"icon": "tji-service-2",
-						"path": "/services/us-it-staffing/data-ai-talent"
+						"name": "Software & Application Development",
+						"icon": "tji-service-1",
+						"path": "/services/technology-staffing/software-application-development"
 					},
 					{
 						"id": 4,
 						"name": "Cybersecurity & IT Support",
 						"icon": "fa-light fa-shield-check",
-						"path": "/services/us-it-staffing/cybersecurity-it-support"
+						"path": "/services/technology-staffing/cybersecurity-it-support"
 					}
 				]
 			},
 			{
 				"id": 2,
-				"name": "U.S. Non-IT Staffing",
-				"path": "/services/us-non-it-staffing",
+				"name": "Packaged Services & Pods",
+				"path": "/services/packaged-services",
 				"items": [
 					{
 						"id": 1,
-						"name": "Administrative & Office Support",
-						"icon": "fa-light fa-briefcase",
-						"path": "/services/us-non-it-staffing/administrative-office-support"
+						"name": "AI Readiness Assessment",
+						"icon": "fa-light fa-microchip",
+						"path": "/services/packaged-services/ai-readiness-assessment"
 					},
 					{
 						"id": 2,
-						"name": "HR & Recruiting",
-						"icon": "fa-light fa-users",
-						"path": "/services/us-non-it-staffing/hr-recruiting"
+						"name": "Cloud Cost & Reliability Review",
+						"icon": "fa-light fa-cloud-check",
+						"path": "/services/packaged-services/cloud-cost-reliability-review"
 					},
 					{
 						"id": 3,
-						"name": "Accounting & Finance",
-						"icon": "fa-light fa-chart-line",
-						"path": "/services/us-non-it-staffing/accounting-finance"
-					},
-					{
-						"id": 4,
-						"name": "Customer Service & Operations",
-						"icon": "fa-light fa-headset",
-						"path": "/services/us-non-it-staffing/customer-service-operations"
+						"name": "Dedicated Engineering Pods",
+						"icon": "fa-light fa-diagram-project",
+						"path": "/services/packaged-services/engineering-pods"
 					}
 				]
 			},
 			{
 				"id": 3,
-				"name": "Contract & Temporary Staffing",
+				"name": "Hiring Models",
 				"path": "/services/contract-temporary-staffing",
 				"items": [
 					{
 						"id": 1,
-						"name": "Short-Term Staffing",
+						"name": "Contract & Temporary Staffing",
 						"icon": "fa-light fa-calendar",
-						"path": "/services/contract-temporary-staffing/short-term-staffing"
+						"path": "/services/contract-temporary-staffing"
 					},
 					{
 						"id": 2,
@@ -95,34 +89,46 @@
 					},
 					{
 						"id": 3,
-						"name": "Seasonal & Peak Support",
-						"icon": "fa-light fa-chart-line-up",
-						"path": "/services/contract-temporary-staffing/seasonal-peak-support"
+						"name": "Direct Hire & Full-Time",
+						"icon": "fa-light fa-user-check",
+						"path": "/services/direct-hire-permanent-placement"
+					},
+					{
+						"id": 4,
+						"name": "Specialized & Hard-to-Fill Roles",
+						"icon": "fa-light fa-magnifying-glass",
+						"path": "/services/direct-hire-permanent-placement/specialized-hard-to-fill-roles"
 					}
 				]
 			},
 			{
 				"id": 4,
-				"name": "Direct Hire & Permanent Placement",
-				"path": "/services/direct-hire-permanent-placement",
+				"name": "Non-IT Staffing",
+				"path": "/services/non-it-staffing",
 				"items": [
 					{
 						"id": 1,
-						"name": "Full-Time Hiring",
-						"icon": "fa-light fa-user-check",
-						"path": "/services/direct-hire-permanent-placement/full-time-hiring"
+						"name": "Administrative & Office Support",
+						"icon": "fa-light fa-briefcase",
+						"path": "/services/non-it-staffing/administrative-office-support"
 					},
 					{
 						"id": 2,
-						"name": "Executive & Leadership Search",
-						"icon": "fa-light fa-user-tie",
-						"path": "/services/direct-hire-permanent-placement/executive-leadership-search"
+						"name": "HR & Recruiting",
+						"icon": "fa-light fa-users",
+						"path": "/services/non-it-staffing/hr-recruiting"
 					},
 					{
 						"id": 3,
-						"name": "Specialized & Hard-to-Fill Roles",
-						"icon": "fa-light fa-magnifying-glass",
-						"path": "/services/direct-hire-permanent-placement/specialized-hard-to-fill-roles"
+						"name": "Accounting & Finance",
+						"icon": "fa-light fa-chart-line",
+						"path": "/services/non-it-staffing/accounting-finance"
+					},
+					{
+						"id": 4,
+						"name": "Customer Service & Operations",
+						"icon": "fa-light fa-headset",
+						"path": "/services/non-it-staffing/customer-service-operations"
 					}
 				]
 			}
@@ -188,6 +194,11 @@
 				"path": "/industries/tourism"
 			}
 		]
+	},
+	{
+		"id": 5,
+		"name": "How We Vet",
+		"path": "/how-we-vet"
 	},
 	{
 		"id": 7,

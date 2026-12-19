@@ -10,7 +10,7 @@ export const siteConfig = {
     company: {
         name: "Alcalix Systems Inc.",
         shortName: "Alcalix",
-        tagline: "U.S. IT & Non-IT Staffing Solutions",
+        tagline: "Your niche hiring partner",
         url: (process.env.NEXT_PUBLIC_SITE_URL || "https://www.alcalix.com").replace(/\/$/, ""),
     },
 
@@ -37,11 +37,8 @@ export const siteConfig = {
         },
     },
     socialLinks: {
-        linkedin: "https://www.linkedin.com/company/alcalix-systems/",
-        instagram: "https://www.instagram.com/alcalix.inc",
+        linkedin: "https://www.linkedin.com/company/alcalix1",
         twitter: "https://x.com/AlcalixInc",
-        facebook: "https://www.facebook.com/", // Placeholder
-        youtube: "https://www.youtube.com/" // Placeholder
     },
 
     // Operating Regions

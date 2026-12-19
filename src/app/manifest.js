@@ -4,7 +4,7 @@ export default function manifest() {
 	return {
 		name: siteConfig.company.name,
 		short_name: siteConfig.company.shortName,
-		description: "Alcalix Systems Inc. provides U.S. IT and Non-IT staffing solutions.",
+		description: `${siteConfig.company.name} — ${siteConfig.company.tagline}. Specialist technology talent, engineering pods, and fixed-scope Cloud & AI delivery.`,
 		start_url: "/",
 		display: "standalone",
 		background_color: "#0B1F3A",
